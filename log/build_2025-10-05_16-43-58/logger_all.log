@@ -1,0 +1,141 @@
+[5.096s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[5.097s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0xffffac819460>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffffac9d5a90>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffffac9d5a90>>, mixin_verb=('build',))
+[6.583s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[6.583s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[6.583s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[6.583s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[6.583s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[6.584s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[6.584s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/janitha/rover_ws'
+[6.584s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[6.584s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[6.584s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[6.584s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[6.584s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[6.585s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[6.585s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[6.585s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[6.585s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[7.296s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[7.296s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[7.297s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[7.297s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[7.297s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[7.297s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[7.297s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[7.297s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[7.297s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[7.298s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[7.298s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[7.298s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[7.298s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[7.298s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[7.298s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[7.298s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[7.298s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[7.298s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[7.298s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[7.299s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[7.299s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[7.299s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[7.299s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[7.299s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[7.299s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[7.299s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[7.299s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[7.299s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[7.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav_robo_test) by extensions ['ignore', 'ignore_ament_install']
+[7.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav_robo_test) by extension 'ignore'
+[7.299s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav_robo_test) by extension 'ignore_ament_install'
+[7.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav_robo_test) by extensions ['colcon_pkg']
+[7.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav_robo_test) by extension 'colcon_pkg'
+[7.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav_robo_test) by extensions ['colcon_meta']
+[7.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav_robo_test) by extension 'colcon_meta'
+[7.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav_robo_test) by extensions ['ros']
+[7.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav_robo_test) by extension 'ros'
+[7.489s] DEBUG:colcon.colcon_core.package_identification:Package 'src/nav_robo_test' with type 'ros.ament_cmake' and name 'nav_robo_test'
+[7.489s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[7.489s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[7.489s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[7.489s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[7.489s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[7.847s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[7.848s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[7.928s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/janitha/rover_ws/install
+[7.935s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 285 installed packages in /opt/ros/jazzy
+[7.938s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[8.303s] Level 5:colcon.colcon_core.verb:set package 'nav_robo_test' build argument 'cmake_args' from command line to 'None'
+[8.303s] Level 5:colcon.colcon_core.verb:set package 'nav_robo_test' build argument 'cmake_target' from command line to 'None'
+[8.303s] Level 5:colcon.colcon_core.verb:set package 'nav_robo_test' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[8.304s] Level 5:colcon.colcon_core.verb:set package 'nav_robo_test' build argument 'cmake_clean_cache' from command line to 'False'
+[8.304s] Level 5:colcon.colcon_core.verb:set package 'nav_robo_test' build argument 'cmake_clean_first' from command line to 'False'
+[8.304s] Level 5:colcon.colcon_core.verb:set package 'nav_robo_test' build argument 'cmake_force_configure' from command line to 'False'
+[8.304s] Level 5:colcon.colcon_core.verb:set package 'nav_robo_test' build argument 'ament_cmake_args' from command line to 'None'
+[8.304s] Level 5:colcon.colcon_core.verb:set package 'nav_robo_test' build argument 'catkin_cmake_args' from command line to 'None'
+[8.304s] Level 5:colcon.colcon_core.verb:set package 'nav_robo_test' build argument 'catkin_skip_building_tests' from command line to 'False'
+[8.304s] DEBUG:colcon.colcon_core.verb:Building package 'nav_robo_test' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/janitha/rover_ws/build/nav_robo_test', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/janitha/rover_ws/install/nav_robo_test', 'merge_install': False, 'path': '/home/janitha/rover_ws/src/nav_robo_test', 'symlink_install': False, 'test_result_base': None}
+[8.304s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[8.306s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[8.307s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/janitha/rover_ws/src/nav_robo_test' with build type 'ament_cmake'
+[8.307s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/janitha/rover_ws/src/nav_robo_test'
+[8.391s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[8.391s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[8.391s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[8.569s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/janitha/rover_ws/build/nav_robo_test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/janitha/rover_ws/build/nav_robo_test -- -j4 -l4
+[9.731s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/janitha/rover_ws/build/nav_robo_test' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/janitha/rover_ws/build/nav_robo_test -- -j4 -l4
+[9.840s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/janitha/rover_ws/build/nav_robo_test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/janitha/rover_ws/build/nav_robo_test
+[9.962s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(nav_robo_test)
+[9.964s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/janitha/rover_ws/build/nav_robo_test' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/janitha/rover_ws/build/nav_robo_test
+[10.027s] Level 1:colcon.colcon_core.environment:checking '/home/janitha/rover_ws/install/nav_robo_test' for CMake module files
+[10.029s] Level 1:colcon.colcon_core.environment:checking '/home/janitha/rover_ws/install/nav_robo_test' for CMake config files
+[10.030s] Level 1:colcon.colcon_core.shell:create_environment_hook('nav_robo_test', 'cmake_prefix_path')
+[10.030s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/hook/cmake_prefix_path.ps1'
+[10.085s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/hook/cmake_prefix_path.dsv'
+[10.087s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/hook/cmake_prefix_path.sh'
+[10.091s] Level 1:colcon.colcon_core.environment:checking '/home/janitha/rover_ws/install/nav_robo_test/lib'
+[10.092s] Level 1:colcon.colcon_core.environment:checking '/home/janitha/rover_ws/install/nav_robo_test/bin'
+[10.092s] Level 1:colcon.colcon_core.environment:checking '/home/janitha/rover_ws/install/nav_robo_test/lib/pkgconfig/nav_robo_test.pc'
+[10.093s] Level 1:colcon.colcon_core.environment:checking '/home/janitha/rover_ws/install/nav_robo_test/lib/python3.12/site-packages'
+[10.093s] Level 1:colcon.colcon_core.environment:checking '/home/janitha/rover_ws/install/nav_robo_test/bin'
+[10.094s] INFO:colcon.colcon_core.shell:Creating package script '/home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/package.ps1'
+[10.146s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/package.dsv'
+[10.201s] INFO:colcon.colcon_core.shell:Creating package script '/home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/package.sh'
+[10.204s] INFO:colcon.colcon_core.shell:Creating package script '/home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/package.bash'
+[10.210s] INFO:colcon.colcon_core.shell:Creating package script '/home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/package.zsh'
+[10.264s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/janitha/rover_ws/install/nav_robo_test/share/colcon-core/packages/nav_robo_test)
+[10.265s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(nav_robo_test)
+[10.265s] Level 1:colcon.colcon_core.environment:checking '/home/janitha/rover_ws/install/nav_robo_test' for CMake module files
+[10.266s] Level 1:colcon.colcon_core.environment:checking '/home/janitha/rover_ws/install/nav_robo_test' for CMake config files
+[10.266s] Level 1:colcon.colcon_core.shell:create_environment_hook('nav_robo_test', 'cmake_prefix_path')
+[10.267s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/hook/cmake_prefix_path.ps1'
+[10.268s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/hook/cmake_prefix_path.dsv'
+[10.320s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/hook/cmake_prefix_path.sh'
+[10.322s] Level 1:colcon.colcon_core.environment:checking '/home/janitha/rover_ws/install/nav_robo_test/lib'
+[10.323s] Level 1:colcon.colcon_core.environment:checking '/home/janitha/rover_ws/install/nav_robo_test/bin'
+[10.323s] Level 1:colcon.colcon_core.environment:checking '/home/janitha/rover_ws/install/nav_robo_test/lib/pkgconfig/nav_robo_test.pc'
+[10.324s] Level 1:colcon.colcon_core.environment:checking '/home/janitha/rover_ws/install/nav_robo_test/lib/python3.12/site-packages'
+[10.324s] Level 1:colcon.colcon_core.environment:checking '/home/janitha/rover_ws/install/nav_robo_test/bin'
+[10.325s] INFO:colcon.colcon_core.shell:Creating package script '/home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/package.ps1'
+[10.326s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/package.dsv'
+[10.378s] INFO:colcon.colcon_core.shell:Creating package script '/home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/package.sh'
+[10.380s] INFO:colcon.colcon_core.shell:Creating package script '/home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/package.bash'
+[10.434s] INFO:colcon.colcon_core.shell:Creating package script '/home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/package.zsh'
+[10.436s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/janitha/rover_ws/install/nav_robo_test/share/colcon-core/packages/nav_robo_test)
+[10.437s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[10.437s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[10.438s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[10.439s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[10.521s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[10.522s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[10.522s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[11.054s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[11.055s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/janitha/rover_ws/install/local_setup.ps1'
+[11.105s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/janitha/rover_ws/install/_local_setup_util_ps1.py'
+[11.108s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/janitha/rover_ws/install/setup.ps1'
+[11.164s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/janitha/rover_ws/install/local_setup.sh'
+[11.166s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/janitha/rover_ws/install/_local_setup_util_sh.py'
+[11.167s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/janitha/rover_ws/install/setup.sh'
+[11.170s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/janitha/rover_ws/install/local_setup.bash'
+[11.226s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/janitha/rover_ws/install/setup.bash'
+[11.228s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/janitha/rover_ws/install/local_setup.zsh'
+[11.230s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/janitha/rover_ws/install/setup.zsh'

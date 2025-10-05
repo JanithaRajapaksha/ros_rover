@@ -1,0 +1,21 @@
+[0.032s] Invoking command in '/home/janitha/rover_ws/build/nav_robo_test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/janitha/rover_ws/build/nav_robo_test -- -j4 -l4
+[0.154s] Invoked command in '/home/janitha/rover_ws/build/nav_robo_test' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/janitha/rover_ws/build/nav_robo_test -- -j4 -l4
+[0.181s] Invoking command in '/home/janitha/rover_ws/build/nav_robo_test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/janitha/rover_ws/build/nav_robo_test
+[0.202s] -- Install configuration: ""
+[0.204s] -- Installing: /home/janitha/rover_ws/install/nav_robo_test/lib/nav_robo_test/uwb_trilateration_node.py
+[0.205s] -- Up-to-date: /home/janitha/rover_ws/install/nav_robo_test/share/ament_index/resource_index/package_run_dependencies/nav_robo_test
+[0.206s] -- Up-to-date: /home/janitha/rover_ws/install/nav_robo_test/share/ament_index/resource_index/parent_prefix_path/nav_robo_test
+[0.206s] -- Up-to-date: /home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/environment/ament_prefix_path.sh
+[0.206s] -- Up-to-date: /home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/environment/ament_prefix_path.dsv
+[0.206s] -- Up-to-date: /home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/environment/path.sh
+[0.206s] -- Up-to-date: /home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/environment/path.dsv
+[0.207s] -- Up-to-date: /home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/local_setup.bash
+[0.207s] -- Up-to-date: /home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/local_setup.sh
+[0.207s] -- Up-to-date: /home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/local_setup.zsh
+[0.207s] -- Up-to-date: /home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/local_setup.dsv
+[0.208s] -- Installing: /home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/package.dsv
+[0.211s] -- Up-to-date: /home/janitha/rover_ws/install/nav_robo_test/share/ament_index/resource_index/packages/nav_robo_test
+[0.213s] -- Up-to-date: /home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/cmake/nav_robo_testConfig.cmake
+[0.213s] -- Up-to-date: /home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/cmake/nav_robo_testConfig-version.cmake
+[0.213s] -- Up-to-date: /home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/package.xml
+[0.218s] Invoked command in '/home/janitha/rover_ws/build/nav_robo_test' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/janitha/rover_ws/build/nav_robo_test

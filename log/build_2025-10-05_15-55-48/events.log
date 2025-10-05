@@ -1,0 +1,195 @@
+[0.000000] (-) TimerEvent: {}
+[0.000402] (nav_robo_test) JobQueued: {'identifier': 'nav_robo_test', 'dependencies': OrderedDict()}
+[0.000957] (nav_robo_test) JobStarted: {'identifier': 'nav_robo_test'}
+[0.099702] (-) TimerEvent: {}
+[0.200048] (-) TimerEvent: {}
+[0.281347] (nav_robo_test) JobProgress: {'identifier': 'nav_robo_test', 'progress': 'cmake'}
+[0.282378] (nav_robo_test) Command: {'cmd': ['/usr/bin/cmake', '/home/janitha/rover_ws/src/nav_robo_test', '-DCMAKE_INSTALL_PREFIX=/home/janitha/rover_ws/install/nav_robo_test'], 'cwd': '/home/janitha/rover_ws/build/nav_robo_test', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'janitha', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/janitha', 'OLDPWD': '/home/janitha/rover_ws/src', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2067', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1002/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1002/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'janitha', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1002.slice/user@1002.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'janitha', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/ubuntu-desktop:@/tmp/.ICE-unix/1861,unix/ubuntu-desktop:/tmp/.ICE-unix/1861', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/96a75df0_bff4_4aac_a599_e419d8266e85', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1002', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1002/.mutter-Xwaylandauth.MU05D3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.119', 'SSH_AUTH_SOCK': '/run/user/1002/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/janitha/rover_ws/build/nav_robo_test', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.300124] (-) TimerEvent: {}
+[0.400423] (-) TimerEvent: {}
+[0.500772] (-) TimerEvent: {}
+[0.601154] (-) TimerEvent: {}
+[0.701548] (-) TimerEvent: {}
+[0.801920] (-) TimerEvent: {}
+[0.902317] (-) TimerEvent: {}
+[1.002682] (-) TimerEvent: {}
+[1.103105] (-) TimerEvent: {}
+[1.203514] (-) TimerEvent: {}
+[1.303918] (-) TimerEvent: {}
+[1.404282] (-) TimerEvent: {}
+[1.504661] (-) TimerEvent: {}
+[1.605026] (-) TimerEvent: {}
+[1.705423] (-) TimerEvent: {}
+[1.805811] (-) TimerEvent: {}
+[1.906197] (-) TimerEvent: {}
+[1.993852] (nav_robo_test) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[2.006286] (-) TimerEvent: {}
+[2.106607] (-) TimerEvent: {}
+[2.206989] (-) TimerEvent: {}
+[2.307367] (-) TimerEvent: {}
+[2.407746] (-) TimerEvent: {}
+[2.508122] (-) TimerEvent: {}
+[2.608538] (-) TimerEvent: {}
+[2.708935] (-) TimerEvent: {}
+[2.809328] (-) TimerEvent: {}
+[2.909695] (-) TimerEvent: {}
+[3.010039] (-) TimerEvent: {}
+[3.110442] (-) TimerEvent: {}
+[3.116708] (nav_robo_test) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[3.210567] (-) TimerEvent: {}
+[3.310946] (-) TimerEvent: {}
+[3.358395] (nav_robo_test) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[3.411083] (-) TimerEvent: {}
+[3.511481] (-) TimerEvent: {}
+[3.611871] (-) TimerEvent: {}
+[3.712221] (-) TimerEvent: {}
+[3.812611] (-) TimerEvent: {}
+[3.913003] (-) TimerEvent: {}
+[3.996024] (nav_robo_test) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[4.011325] (nav_robo_test) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[4.013067] (-) TimerEvent: {}
+[4.017387] (nav_robo_test) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[4.028777] (nav_robo_test) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[4.113204] (-) TimerEvent: {}
+[4.157332] (nav_robo_test) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[4.213327] (-) TimerEvent: {}
+[4.313681] (-) TimerEvent: {}
+[4.414072] (-) TimerEvent: {}
+[4.443435] (nav_robo_test) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[4.456417] (nav_robo_test) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[4.456833] (nav_robo_test) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[4.457518] (nav_robo_test) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[4.514181] (-) TimerEvent: {}
+[4.614570] (-) TimerEvent: {}
+[4.693698] (nav_robo_test) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.3 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[4.714644] (-) TimerEvent: {}
+[4.814946] (-) TimerEvent: {}
+[4.915327] (-) TimerEvent: {}
+[5.015685] (-) TimerEvent: {}
+[5.110152] (nav_robo_test) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[5.115774] (-) TimerEvent: {}
+[5.216067] (-) TimerEvent: {}
+[5.316461] (-) TimerEvent: {}
+[5.416840] (-) TimerEvent: {}
+[5.517261] (-) TimerEvent: {}
+[5.748660] (-) TimerEvent: {}
+[5.849025] (-) TimerEvent: {}
+[5.949415] (-) TimerEvent: {}
+[6.049819] (-) TimerEvent: {}
+[6.150168] (-) TimerEvent: {}
+[6.250525] (-) TimerEvent: {}
+[6.350886] (-) TimerEvent: {}
+[6.451274] (-) TimerEvent: {}
+[6.551613] (-) TimerEvent: {}
+[6.651987] (-) TimerEvent: {}
+[6.752366] (-) TimerEvent: {}
+[6.852750] (-) TimerEvent: {}
+[6.953142] (-) TimerEvent: {}
+[7.053541] (-) TimerEvent: {}
+[7.153889] (-) TimerEvent: {}
+[7.254267] (-) TimerEvent: {}
+[7.354647] (-) TimerEvent: {}
+[7.455055] (-) TimerEvent: {}
+[7.555463] (-) TimerEvent: {}
+[7.655839] (-) TimerEvent: {}
+[7.756177] (-) TimerEvent: {}
+[7.856566] (-) TimerEvent: {}
+[7.956939] (-) TimerEvent: {}
+[8.057326] (-) TimerEvent: {}
+[8.157711] (-) TimerEvent: {}
+[8.258077] (-) TimerEvent: {}
+[8.358475] (-) TimerEvent: {}
+[8.458846] (-) TimerEvent: {}
+[8.559232] (-) TimerEvent: {}
+[8.659623] (-) TimerEvent: {}
+[8.759999] (-) TimerEvent: {}
+[8.860436] (-) TimerEvent: {}
+[8.960811] (-) TimerEvent: {}
+[9.061193] (-) TimerEvent: {}
+[9.161588] (-) TimerEvent: {}
+[9.261982] (-) TimerEvent: {}
+[9.362395] (-) TimerEvent: {}
+[9.462853] (-) TimerEvent: {}
+[9.563266] (-) TimerEvent: {}
+[9.663668] (-) TimerEvent: {}
+[9.764040] (-) TimerEvent: {}
+[9.864442] (-) TimerEvent: {}
+[9.964822] (-) TimerEvent: {}
+[10.065202] (-) TimerEvent: {}
+[10.165591] (-) TimerEvent: {}
+[10.265963] (-) TimerEvent: {}
+[10.366342] (-) TimerEvent: {}
+[10.466716] (-) TimerEvent: {}
+[10.567089] (-) TimerEvent: {}
+[10.667539] (-) TimerEvent: {}
+[10.767911] (-) TimerEvent: {}
+[10.868259] (-) TimerEvent: {}
+[10.915406] (nav_robo_test) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.1 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[10.968335] (-) TimerEvent: {}
+[11.068650] (-) TimerEvent: {}
+[11.168969] (-) TimerEvent: {}
+[11.269328] (-) TimerEvent: {}
+[11.369682] (-) TimerEvent: {}
+[11.470047] (-) TimerEvent: {}
+[11.570438] (-) TimerEvent: {}
+[11.670803] (-) TimerEvent: {}
+[11.771157] (-) TimerEvent: {}
+[11.871495] (-) TimerEvent: {}
+[11.971868] (-) TimerEvent: {}
+[12.072236] (-) TimerEvent: {}
+[12.172603] (-) TimerEvent: {}
+[12.238040] (nav_robo_test) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[12.238417] (nav_robo_test) StdoutLine: {'line': b"-- Configured 'flake8' exclude dirs and/or files: \n"}
+[12.272682] (-) TimerEvent: {}
+[12.373037] (-) TimerEvent: {}
+[12.378260] (nav_robo_test) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[12.473163] (-) TimerEvent: {}
+[12.515414] (nav_robo_test) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[12.573287] (-) TimerEvent: {}
+[12.673647] (-) TimerEvent: {}
+[12.774037] (-) TimerEvent: {}
+[12.792337] (nav_robo_test) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[12.874130] (-) TimerEvent: {}
+[12.931954] (nav_robo_test) StdoutLine: {'line': b'-- Configuring done (12.5s)\n'}
+[12.937899] (nav_robo_test) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[12.941403] (nav_robo_test) StdoutLine: {'line': b'-- Build files have been written to: /home/janitha/rover_ws/build/nav_robo_test\n'}
+[12.950246] (nav_robo_test) CommandEnded: {'returncode': 0}
+[12.950915] (nav_robo_test) JobProgress: {'identifier': 'nav_robo_test', 'progress': 'build'}
+[12.952435] (nav_robo_test) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/janitha/rover_ws/build/nav_robo_test', '--', '-j4', '-l4'], 'cwd': '/home/janitha/rover_ws/build/nav_robo_test', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'janitha', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/janitha', 'OLDPWD': '/home/janitha/rover_ws/src', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2067', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1002/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1002/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'janitha', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1002.slice/user@1002.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'janitha', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/ubuntu-desktop:@/tmp/.ICE-unix/1861,unix/ubuntu-desktop:/tmp/.ICE-unix/1861', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/96a75df0_bff4_4aac_a599_e419d8266e85', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1002', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1002/.mutter-Xwaylandauth.MU05D3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.119', 'SSH_AUTH_SOCK': '/run/user/1002/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/janitha/rover_ws/build/nav_robo_test', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[12.974248] (-) TimerEvent: {}
+[13.025094] (nav_robo_test) CommandEnded: {'returncode': 0}
+[13.026060] (nav_robo_test) JobProgress: {'identifier': 'nav_robo_test', 'progress': 'install'}
+[13.042715] (nav_robo_test) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/janitha/rover_ws/build/nav_robo_test'], 'cwd': '/home/janitha/rover_ws/build/nav_robo_test', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'janitha', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/janitha', 'OLDPWD': '/home/janitha/rover_ws/src', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2067', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1002/bus', 'COLORTERM': 'truecolor', 'GNOME_KEYRING_CONTROL': '/run/user/1002/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'janitha', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1002.slice/user@1002.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'janitha', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/ubuntu-desktop:@/tmp/.ICE-unix/1861,unix/ubuntu-desktop:/tmp/.ICE-unix/1861', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/96a75df0_bff4_4aac_a599_e419d8266e85', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1002', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1002/.mutter-Xwaylandauth.MU05D3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.119', 'SSH_AUTH_SOCK': '/run/user/1002/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/janitha/rover_ws/build/nav_robo_test', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[13.058716] (nav_robo_test) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[13.059039] (nav_robo_test) StdoutLine: {'line': b'-- Installing: /home/janitha/rover_ws/install/nav_robo_test/lib/nav_robo_test/uwb_trilateration_node.py\n'}
+[13.059469] (nav_robo_test) StdoutLine: {'line': b'-- Installing: /home/janitha/rover_ws/install/nav_robo_test/share/ament_index/resource_index/package_run_dependencies/nav_robo_test\n'}
+[13.059719] (nav_robo_test) StdoutLine: {'line': b'-- Installing: /home/janitha/rover_ws/install/nav_robo_test/share/ament_index/resource_index/parent_prefix_path/nav_robo_test\n'}
+[13.059968] (nav_robo_test) StdoutLine: {'line': b'-- Installing: /home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/environment/ament_prefix_path.sh\n'}
+[13.060146] (nav_robo_test) StdoutLine: {'line': b'-- Installing: /home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/environment/ament_prefix_path.dsv\n'}
+[13.060318] (nav_robo_test) StdoutLine: {'line': b'-- Installing: /home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/environment/path.sh\n'}
+[13.060480] (nav_robo_test) StdoutLine: {'line': b'-- Installing: /home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/environment/path.dsv\n'}
+[13.060639] (nav_robo_test) StdoutLine: {'line': b'-- Installing: /home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/local_setup.bash\n'}
+[13.060820] (nav_robo_test) StdoutLine: {'line': b'-- Installing: /home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/local_setup.sh\n'}
+[13.061002] (nav_robo_test) StdoutLine: {'line': b'-- Installing: /home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/local_setup.zsh\n'}
+[13.061171] (nav_robo_test) StdoutLine: {'line': b'-- Installing: /home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/local_setup.dsv\n'}
+[13.061367] (nav_robo_test) StdoutLine: {'line': b'-- Installing: /home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/package.dsv\n'}
+[13.061602] (nav_robo_test) StdoutLine: {'line': b'-- Installing: /home/janitha/rover_ws/install/nav_robo_test/share/ament_index/resource_index/packages/nav_robo_test\n'}
+[13.061823] (nav_robo_test) StdoutLine: {'line': b'-- Installing: /home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/cmake/nav_robo_testConfig.cmake\n'}
+[13.061963] (nav_robo_test) StdoutLine: {'line': b'-- Installing: /home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/cmake/nav_robo_testConfig-version.cmake\n'}
+[13.062119] (nav_robo_test) StdoutLine: {'line': b'-- Installing: /home/janitha/rover_ws/install/nav_robo_test/share/nav_robo_test/package.xml\n'}
+[13.065246] (nav_robo_test) CommandEnded: {'returncode': 0}
+[13.074640] (-) TimerEvent: {}
+[13.175051] (-) TimerEvent: {}
+[13.275450] (-) TimerEvent: {}
+[13.375762] (-) TimerEvent: {}
+[13.476118] (-) TimerEvent: {}
+[13.576496] (-) TimerEvent: {}
+[13.676876] (-) TimerEvent: {}
+[13.777262] (-) TimerEvent: {}
+[13.877648] (-) TimerEvent: {}
+[13.978035] (-) TimerEvent: {}
+[14.078402] (-) TimerEvent: {}
+[14.178694] (-) TimerEvent: {}
+[14.279013] (-) TimerEvent: {}
+[14.305304] (nav_robo_test) JobEnded: {'identifier': 'nav_robo_test', 'rc': 0}
+[14.307124] (-) EventReactorShutdown: {}
